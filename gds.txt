@@ -1,0 +1,634 @@
+ok so i wanna build a simulator kind game.
+this game is is based on a servace of building and renovating rooms into gaming rooms. the player/players in this game renovete costumers rooms into gaming rooms.
+i want the game to be closely tied to the real world concept of this task. 
+for simplicity im just explaining how the game goes on as i spawn in the world. 
+
+1. i press on the game icon and the game loads up and im greeted with a menue. 
+2. the menue has a few options. 
+Newgame, Load game and options.
+NEW GAME 
+under new game we get 2 options. 
+single player/ multiplayer.
+SINGLE PLAYER
+on single player we get a singleplayer world which will be explained further down the line. 
+MULTIPLAYER
+in multiplayer there are again two options. 
+create world and join world.
+CREATE WORLD 
+under create world we get a form type in this form we give the world a name, set difficulty , then set wether the world is private or public and than we set the type, 
+there are 2 types 1st is co-op multiplayer and the 2nd is the competitive multiplayer. 
+CO-OP
+in co-op multiplayer players(upto 4) work togather to run the businsess. so all npcs are attracted to a single store. 
+further down we can add ai competitor stores so if there are better offers on the competitors the npcs will be attracted there.
+COMPETITIVE
+in the competitive mode the players have different businesses and work independently. so that means if a player has better offers than the rest the npcs will be attracted to his store and hence get more costumers to grow faster.
+LOAD GAME
+now in the loadgame option we get a list of worlds the player has created or has access to. lets say a player is tagged as a operator in a multiplayer world, even though the player did not create the world the player will have access to that world at all times. this concept is simmilar to minecraft.
+OPTIONS
+and in the options we get different kinds of settings and all which are common to any other game.
+GAMEPLAY
+so the gameplay is pritty simmialr for the all the types for the player.
+we spawn in an open world city where after wadering around and completing a basic teutorial on now to move around, crouch and basic interact and drive we get a call.
+its a costumer we pick up and the costumer says.Hey ive heard that you have some knoladge about pcs and stuff. wanna pay a visit to me. i want help making my room into a gaming room. i can offer some cash in return. we reply with sure where do i need to come and get an address where we drive to
+we arrive to the address and the costumer explains us about what he wants to play and what he wants his room to look like and his budget.
+this is where another tutorial starts. it instructs us.
+pull out phone using tab key.
+go to cart
+order parts
+the parts arrive outside the house and the tutorial asks us to placethem in the room.
+it helps us arrange sofa, table chairs and monitor and all. also assemble the pc.
+after this the costumer arrives and reviews the build and pays us.
+there is a small mechanic that if the rating is above 7 stars out of 10 the costrumer can pay extra. if its 7 stars 7% over the decided amount, if 8 stars ythan 8% and so on up to 10 stars
+afther this we leave the building and get more calls to build pcs which we do in a simmialr pattern.
+as we level up we work with more components. lets say for the first level we had very low level pc components but as we level up we might get to work with the rx 9070xt or the rtx 5090.
+also as we level up we buy a small building/ office which we use to operate the whole operation, along with a storage to store parts.
+than we unlock the ablity to create blueprints.
+we create some predefined setups for a set range of budgets which can we set up faster than placeing every single part and costs lesser too.
+than we unlock employees which come in a few types.
+1. is a call center employee. this employee recives calls in the office and finilises deals and puts them on notice board.
+2. restokers are employees the employee which restock the storage and also give notification if they notice if some iten is less in storage. they also use noticeboard to put up stock reports every end of day in the game.
+3. there are costumer attenders. these are employees that have access to the blueprints in the office.
+ so they pick up the costumer orders from the notice board than pick up stock reports and also pick up blueprints. 
+they compair first which blueprint matches the costumers budget and demand than they see if the amount parts are avilable in stock if they are they put on the notice board a demand notice. 
+the restocker picks up the demand notice and dilivers the parts in the demand notice in the truck. 
+than the costumer attender drives the car to the costumers address and makes the complete room and we recive all the money. 
+but if some parts are missing than he puts a order notice which the player has to pick up and order the parts and when the parts are ordered and a new stock report is put up the costumer attender puts up the demand notice and the rest is simmialr process.
+4. than we have secaurity guards which see that the storage is safe and no theves are able to enter.
+the nps also have a system.
+5.Interior Designer Design rooms,Suggest layouts,Create room plans,Improve with experience
+in the game the npcs priffer a company to make their rooms according to the stars they are rated online. these stars are an average of the stars that the game awards you for every order completion. these depend on Gaming Performance,Design Quality,Value for Money,Delivery Speed,Customer Service
+so in competitive mode you will have players competing each other for more costumers and in single player or co-op mode you will have companies run by ai in the game compete against you. the ai starts its company after you have completed 20 orders.
+the difficulty makes the ai smarter and faster to adapt. and the ai works on simple algorithm
+in the game we will have also have an advertisment mechanic, the player can make a website to sell and advitise their products and also ads on streets and all can also be run by posters and banners and all.
+costumers shall have unique personalities. 
+for eg. Competitive gamer,Casual gamer,Streamer,Luxury customer,VR enthusiast,Console gamer,RGB lover,Minimalist
+the game will have time and deadlines mechanic costumers can ask-Finish before a specific date,Urgent jobs,Flexible jobs.
+we will have a mechanic for different types of suppers, some might provide faster dilivary, some may have better warranty etc.
+than there are mechanics for wether where Rain slows deliveries,Storms delay trucks,Bad weather affects travel.
+the ai competoters in the game Advertise,Hire employees,Expand,Buy trucks,Improve reputation,Adjust prices,Upgrade offices,Compete for customers
+blueprints will have dufferent types Budget Gamer,RGB Paradise,Streamer Studio,Minimalist,Console Lounge,VR Room,Esports Setup,Luxury Setup
+you may make different itterations of a blueprint and some might become more famous than the others and costumers may actually point out to exact blueprints rather than just telling games and budjet. its like a shopping pack like saying i want a 6 pack soda insted of naming every individual one.
+Money can also be spent on Better warehouse,Parking,Delivery vehicles,Advertising,Better office,Showroom,Forklifts,Manufacturing furniture,Opening new branches
+# Employee System
+The employee system is designed to simulate a real hiring market where employees are valuable resources rather than simple upgrades. Every employee is an individual with different skills, salaries, experience levels, and personalities. In multiplayer, all companies compete for the same workforce, while in single-player, AI companies compete against the player for employees.
+# 1. Employee Market
+* Employees are hired through a City Employment Market.
+* The market refreshes every in-game day at a fixed time (for example, 8:00 AM).
+* Every refresh generates a new list of available employees.
+* The number of available employees depends on the city's population and economic conditions.
+* Every employee has their own profile including:
+  * Name
+  * Portrait
+  * Daily salary
+  * Overall rating
+  * Experience levels
+  * Personality traits
+  * Current mood
+  * Expected salary
+  * Previous employers (optional)
+* Once an employee is hired, they are immediately removed from the market.
+# 2. Competitive Hiring
+* Every company in the world shares the same employee market.
+* If another player or AI company hires an employee before you, that employee becomes unavailable.
+* High-quality employees become highly competitive resources.
+* Players must decide quickly whether to hire expensive employees before someone else does.
+* AI companies evaluate employee quality and may hire desirable candidates immediately depending on the selected difficulty.
+# 3. Employee Rarity
+Employees are divided into rarity categories.
+### Common
+* Beginner employees.
+* Low salaries.
+* Limited experience.
+* Frequently available.
+### Skilled
+* Moderate experience.
+* Better work efficiency.
+* Slightly higher salary.
+### Professional
+* Highly experienced.
+* Reliable.
+* Can perform difficult tasks efficiently.
+### Expert
+* Very rare.
+* Excellent at one or more job types.
+* Expensive to hire and maintain.
+### Legendary
+* Extremely rare.
+* May appear only once every several in-game weeks.
+* Possess exceptional abilities and multiple specialties.
+* Highly desired by every company.
+# 4. Employee Skills
+Each employee has experience levels for every job they can perform.
+Examples include:
+* Customer Service
+* PC Assembly
+* Interior Decoration
+* Delivery Driving
+* Warehouse Management
+* Restocking
+* Security
+* Inventory Management
+* Cleaning
+* Office Administration
+Each skill is displayed independently.
+Some employees may specialize in only one field while others can perform multiple jobs.
+# 5. Employee Levels
+* Employees gain experience by performing their assigned jobs.
+* The more work they complete successfully, the faster they level up.
+* Higher levels increase:
+  * Speed
+  * Accuracy
+  * Efficiency
+  * Customer satisfaction
+* Veteran employees become valuable long-term assets.
+# 6. Employee Personalities
+Every employee has one or more personality traits.
+Examples include:
+### Workaholic
+* Works faster.
+* Less affected by staff room quality.
+* More willing to work overtime.
+### Perfectionist
+* Produces higher quality work.
+* Takes slightly longer to finish jobs.
+### Friendly
+* Improves nearby employees' mood.
+* Reduces workplace stress.
+### Fast Learner
+* Gains experience faster.
+### Veteran
+* Starts with high experience.
+* Learns slowly because of existing expertise.
+### Lazy
+* Lower salary expectations.
+* Works slower than average.
+These personalities make every employee feel unique.
+# 7. Staff Room
+Every company office contains a dedicated staff room.
+The quality of this room directly affects employee happiness.
+The player can decorate and furnish the room with items such as:
+* Chairs
+* Tables
+* Sofas
+* Coffee machines
+* Water dispensers
+* Snack vending machines
+* Television
+* Gaming consoles
+* Gaming PCs
+* Pool tables
+* Arcade machines
+* Plants
+* Air conditioning
+* Decorative lighting
+Better furniture increases overall staff happiness.
+# 8. Employee Mood
+Every employee has a mood value that changes over time.
+Mood levels include:
+* Excellent
+* Happy
+* Neutral
+* Unhappy
+* Very Unhappy
+* Miserable
+Mood affects employee performance.
+Happy employees:
+* Work faster.
+* Make fewer mistakes.
+* Complete higher quality work.
+* Are less likely to resign.
+Unhappy employees:
+* Work slower.
+* Make more mistakes.
+* Take longer breaks.
+* Produce lower quality work.
+* Are more likely to quit.
+# 9. Mood Calculation
+Mood is influenced by several factors.
+The most important factor is the quality of the staff room.
+Other influences may include:
+* Salary
+* Recent workload
+* Successful projects
+* Workplace relationships
+* Promotions
+* Bonuses
+The staff room should remain the primary contributor to employee happiness.
+# 10. Employee Resignation
+Employees do not leave immediately.
+If an employee remains unhappy for an extended period:
+* They submit a resignation notice.
+* The player receives a notification.
+* The employee continues working during the notice period.
+The notice period may last several in-game days.
+During this time the player can attempt to retain the employee.
+Possible actions include:
+* Improve the staff room.
+* Increase salary.
+* Offer bonuses.
+* Promote the employee.
+* Reduce workload.
+If the employee becomes satisfied again before the notice period ends, they may withdraw their resignation.
+Otherwise, they leave permanently.
+# 11. Counter Offers
+Other companies may attempt to recruit your experienced employees.
+When this happens:
+* The employee informs you about the offer.
+* The player can choose to:
+  * Match the salary.
+  * Offer a promotion.
+  * Give a bonus.
+  * Decline the offer.
+If the player refuses, the employee may leave after their notice period.
+# 12. Employee Reputation
+Companies develop a reputation as employers.
+Good employer reputation:
+* Attracts better applicants.
+* Increases employee loyalty.
+* Reduces resignation rates.
+* Increases chances of rare employees applying.
+Poor employer reputation:
+* Fewer applicants.
+* Mostly inexperienced employees.
+* Higher resignation rates.
+* Difficulty hiring experts.
+# 13. Employee Relationships
+Employees gradually build relationships with coworkers.
+Employees who frequently work together become friends.
+Positive relationships:
+* Increase morale.
+* Improve teamwork.
+* Increase work speed.
+Poor relationships:
+* Lower productivity.
+* Increase workplace conflicts.
+* Increase resignation chances.
+# 15. Employee Loss
+Experienced employees become valuable assets.
+If an experienced employee leaves:
+* The company loses all the experience they gained.
+* The player must train a replacement.
+* A competing company may benefit if they hire the departing employee.
+This makes retaining skilled workers just as important as hiring them.
+# 16. Strategic Gameplay
+The employee system is intended to create meaningful business decisions rather than simply automating tasks.
+The player must balance:
+* Hiring skilled employees before competitors.
+* Managing salaries.
+* Maintaining an enjoyable staff room.
+* Preventing burnout.
+* Retaining experienced workers.
+* Building a positive employer reputation.
+* Deciding when to invest in employees versus expanding the business.
+As the company grows, employee management becomes one of the most important aspects of running a successful gaming room renovation business, adding depth to both the single-player experience and competitive multiplayer.
+Bank System for the Game
+1. Purpose of the Bank
+
+The bank should not just be a place to store money. It should be a full business tool that helps the player:
+
+save earnings safely
+take loans for growth
+manage cash flow
+survive bad months
+finance expensive upgrades
+build credit and trust
+
+This makes the business side feel real.
+
+2. Bank Account Types
+Personal Wallet
+
+This is the money the player carries for small purchases, travel, emergency spending, or quick actions.
+
+Business Account
+
+This is the company’s main account.
+
+job payments go here
+employee salaries come out of here
+loan payments are deducted here
+office upgrades are paid from here
+Savings Account
+
+Money stored here earns a small amount of interest over time, but is harder to access quickly.
+
+Emergency Reserve
+
+A protected account used for bad days.
+
+can be unlocked later
+useful during low job volume
+prevents total bankruptcy
+3. Loan System
+
+Loans are the main part of the bank.
+
+The player can borrow money for:
+
+buying a new office
+expanding storage
+purchasing trucks
+hiring workers
+buying expensive equipment
+covering a bad cash month
+opening a new branch
+
+This matches your game’s growth direction, where money is spent on things like better warehouse, parking, delivery vehicles, advertising, better office, showroom, forklifts, manufacturing furniture, and new branches.
+
+Loan Types
+Small Business Loan
+low amount
+easy approval
+short repayment period
+good for early-game emergencies
+Growth Loan
+medium amount
+used for office expansion, trucks, and storage
+moderate interest
+Expansion Loan
+large amount
+used for branches, showrooms, and bigger operations
+stricter approval
+Equipment Loan
+used for PCs, tools, furniture, warehouse machines, and delivery tools
+may be tied to specific purchases
+Emergency Loan
+high interest
+fast approval
+meant for survival, but risky
+4. Credit Score / Bank Reputation
+
+The bank should trust the player based on behavior.
+
+Credit Score Factors
+on-time repayment
+total debt
+missed payments
+business profit stability
+company reputation
+unpaid salaries or bills
+previous loan history
+High Credit Score
+better loan approval
+lower interest
+larger loan limits
+faster approval
+access to premium banking perks
+Low Credit Score
+higher interest
+smaller loans
+possible denial
+more fees
+bank may demand collateral
+
+This creates long-term planning instead of just grabbing money whenever needed.
+
+5. Interest and Repayment
+Interest
+
+Every loan should have interest that makes borrowing useful but not free.
+
+Example structure:
+
+small loan: low interest
+medium loan: moderate interest
+large loan: higher interest
+emergency loan: very high interest
+Repayment Options
+daily repayment
+weekly repayment
+monthly repayment
+flexible payment plan
+Repayment Behavior
+
+The player can:
+
+pay early to reduce interest burden
+pay minimum amount to stay alive
+refinance the loan
+delay payment and take penalties
+settle debt in full when business improves
+6. Bank Approval System
+
+Not every loan should be automatically available.
+
+Approval Factors
+credit score
+current profit
+company size
+existing debt
+office value
+storage value
+number of employees
+recent failed payments
+
+A new company may only get small loans at first, while a successful company can unlock major financing.
+
+7. Collateral System
+
+For bigger loans, the bank may require security.
+
+Collateral can include:
+
+office building
+warehouse
+trucks
+expensive equipment
+stock inventory
+branch property
+
+If the player fails to repay:
+
+the bank may seize collateral
+the company may lose assets
+operations may slow down badly
+
+This makes big loans powerful but dangerous.
+
+8. Late Payments and Penalties
+
+If the player misses a repayment:
+
+a late fee is added
+credit score drops
+the bank sends warning notices
+loan interest may increase
+some bank services may become unavailable
+
+If the player keeps missing payments:
+
+the bank may freeze accounts
+seize assets
+block new loans
+push the company toward bankruptcy
+9. Bank Use in Gameplay
+
+The bank should connect to the rest of the game loop.
+
+Early Game
+take small loan
+buy basic tools
+handle first jobs
+repay slowly
+Mid Game
+expand office
+hire employees
+buy trucks
+increase storage
+manage payroll
+Late Game
+open branches
+take large expansion loans
+refinance debt
+invest in automation
+support multiple operations
+10. Payroll and Bank Automation
+
+This will make the employee system smoother.
+
+The bank can automatically:
+
+pay salaries
+deduct loan installments
+transfer business earnings
+move money into savings
+alert the player when cash is low
+
+That way the player is managing a real company, not manually moving money every second.
+
+11. Business Emergencies
+
+The bank can save or punish the player during crises.
+
+Examples:
+
+too many employees needing pay
+truck repairs
+stock shortage
+expensive customer order
+bad weather causing delayed payments
+low reputation hurting job flow
+
+In these cases the player may need:
+
+an overdraft
+emergency loan
+asset sale
+restructuring plan
+12. Overdraft System
+
+If the business account goes negative:
+
+the bank covers the temporary shortfall
+but charges a fee
+and gives a warning
+
+If the player stays negative too long:
+
+account penalties increase
+reputation falls
+loan approval becomes harder
+13. Investment and Interest Earnings
+
+The bank can also help growth in a positive way.
+
+Money in savings can:
+
+earn interest
+unlock long-term financial planning
+protect emergency reserves
+reward disciplined players
+
+This gives players a reason to keep money instead of spending everything immediately.
+
+14. UI Ideas
+
+The bank interface can have tabs like:
+
+Accounts
+Loans
+Repayment
+Credit Score
+Savings
+Statements
+Warnings
+History
+Useful Displays
+current cash
+total debt
+next payment date
+interest rate
+credit score
+available loan limit
+collateral status
+15. Fun Gameplay Ideas
+
+To make the bank feel alive, add:
+
+bank manager NPC
+approval dialogues
+loan offers from different banks
+special promos for good credit
+harsh conditions for risky borrowers
+refinance offers
+bankruptcy warnings
+debt recovery events
+
+You could even have different banks with different personalities:
+
+Friendly Local Bank — easier loans, smaller limits
+Big Corporate Bank — large loans, strict rules
+Risk Bank — gives money fast, but punishes hard
+Prestige Bank — for rich companies with high reputation
+16. Best Loan Progression for Your Game
+
+A clean progression could be:
+
+Stage 1
+
+small loan for startup tools
+
+Stage 2
+
+medium loan for office and staff room
+
+Stage 3
+
+expansion loan for trucks and storage
+
+Stage 4
+
+major loan for branch building
+
+Stage 5
+
+business empire financing with multiple revenue streams
+17. Why This System Works Well
+
+This bank system fits your game because your concept already relies on:
+
+money from customer jobs
+expanding offices
+hiring workers
+storing parts
+buying vehicles and upgrades
+competing with AI companies
+
+A bank makes all of that feel connected and believable. It also adds risk, strategy, and pressure, which is exactly what a business simulator needs.
+## Thieves System
+
+The file already establishes that **security guards protect the storage so thieves cannot enter**. That is the only explicit thief-related rule in the source, so the rest below is a gameplay expansion built on top of that idea.
+
+Thieves can act as a light threat that makes security matter. Their main target is the company storage, especially when expensive parts, rare components, or large stock deliveries are kept inside. If the player invests poorly in security, thieves can sneak in at night or during weak patrol hours and steal inventory, cash, or high-value equipment.
+
+A good thieves system can work like this:
+
+* **Low security**: thieves appear more often and steal faster.
+* **Strong security**: theft attempts are detected early and usually fail.
+* **Weak storage lighting or open access points**: thieves find it easier to enter.
+* **Rare part storage**: attracts better-trained thieves.
+* **Night shifts**: security guards can reduce risk if they are active and alert.
+
+Thieves should not feel random. They should be a consequence of bad planning, low security investment, or leaving valuable stock unprotected. The player then has to decide whether to spend money on better guards, cameras, alarms, locked storage rooms, or patrol upgrades.
+
+This makes security a real strategic system instead of a background job. A thief loss should hurt the business enough to matter, but not so much that it feels unfair.
